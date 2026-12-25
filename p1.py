@@ -15,3 +15,4 @@ def orders():
     ]
     return inventory
 print(orders)
+print(123)
